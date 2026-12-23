@@ -1,0 +1,7 @@
+# Autoshopify.py — Python 3.9+
+# async HTTP client
+aiohttp>=3.9.0
+# Flask web server (app object, routes)
+Flask>=3.0.0
+# stdlib only, no pins needed:
+# asyncio, json, re, random, argparse, urllib.parse, os, time
